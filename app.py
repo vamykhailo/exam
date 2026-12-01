@@ -12,7 +12,7 @@ def factorial(n):
 
 
 if __name__ == "__main__":
-    print("Автор: Михайло Вахнюк")
+    print("Автор студент: Михайло Вахнюк")
 
     if len(sys.argv) > 1:
         n = int(sys.argv[1])
