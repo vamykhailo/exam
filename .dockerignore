@@ -1,0 +1,10 @@
+.git/
+.github/
+.gitignore
+__pycache__/
+*.pyc
+.venv/
+terraform/
+.env
+.env.*
+test_app.py
